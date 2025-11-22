@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Miss+Fajardose&family=Pacifico&display=swap');
+:root {
+  --primary-color: #be9292;
+  --secondary-color: #fff1fb;
+  --accent-color: #ff4081;
+  --background-color: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow: hidden;
+  background: linear-gradient(to bottom, var(--primary-color));
+}
+
+/* Headings */
+h2 {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4rem;
+  color: var(--accent-color);
+  text-align: center;
+}
+
+/* The First Section of the Love Calculator */
+.start-game-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  cursor: pointer;
+  width: 30%;
+  height: 20%;
+  box-shadow: 0 5px rgba(172, 136, 136, 0.2), 0 10px 15px rgba(0, 0, 0, 0.3);
+  font-size: 1.5rem;
+}
+
+/* The Second Section of the Love Calculator */
+.love-calculator {
+  border: 3px solid var(--primary-color);
+  border-radius: 14.8%;
+  width: 65vw;
+  height: 40vw;
+  margin: 2.2% auto;
+  background-color: var(--secondary-color);
+  position: relative;
+}
+
+/*Arrow Icon*/
+.fa-arrow-left {
+  position: absolute;
+  top: 10%;
+  left: 2%;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+/*The Refresh Button, Percentage Display, Input Fields, and Check Button*/
+.refresh-btn {
+  width: 10%;
+  height: 5vh;
+  background-color: var(--secondary-color);
+  border: 2px solid var(--primary-color);
+  cursor: pointer;
+  position: absolute;
+  top: 10%;
+  left: 8%;
+  color: var(--primary-color);
+}
+.percent-display {
+  border: none;
+  border-top-right-radius: 53%;
+  text-align: center;
+  padding: 4%;
+  font-size: 4rem;
+  font-family: 'VT323', monospace;
+  width: 20vw;
+  height: 10vw;
+  position: absolute;
+  left: 69%;
+  background-color: var(--background-color);
+}
+
+.input-container {
+  position: relative;
+  top: 24.5%;
+}
+.input {
+  border: none;
+  width: 31vw;
+  height: 8vh;
+  margin-top: 5%;
+  margin-left: 1%;
+  padding-left: 2%;
+  font-size: 1.5em;
+}
+
+.input::placeholder {
+  color: rgb(196, 196, 196);
+}
+
+.check-btn {
+  width: 10%;
+  height: 5vh;
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  background-color: var(--secondary-color);
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+/*Icons*/
+.fa-heart,
+.fa-heart-broken {
+  position: absolute;
+  left: 84.5%;
+  top: 30%;
+  transform: translateX(-50%);
+}
+
+/*Result Textarea*/
+.result {
+  width: 63.5vw;
+  height: 25vh;
+  margin-left: 0.8%;
+  margin-top: 14%;
+  border-bottom-left-radius: 30%;
+  border-bottom-right-radius: 30%;
+  border: none;
+  padding-left: 1%;
+  padding-top: 7%;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.visibility {
+  display: none;
+}
+
+.shake {
+  animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate(-1px, 1px) rotate(-2deg);
+  }
+  40% {
+    transform: translate(1px, -1px) rotate(2deg);
+  }
+  60% {
+    transform: translate(-1px, 1px) rotate(-2deg);
+  }
+  80% {
+    transform: translate(1px, -1px) rotate(2deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  /* 0%   { transform: translateX(0); }
+  25%  { transform: translateX(-4px); }
+  50%  { transform: translateX(4px); }
+  75%  { transform: translateX(-4px); }
+  100% { transform: translateX(0); } */
+
+}
+
+/*Responsivenesss*/
+@media (max-width: 768px) {
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  .love-calculator {
+    width: 90vw;
+    height: 120vw;
+  }
+  .percent-display {
+    width: 50vw;
+    height: 25vw;
+    font-size: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .input {
+    width: 80vw;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+  .check-btn,
+  .refresh-btn {
+    top: 60%;
+    width: 30%;
+    height: 50px;
+    font-size: 1rem;
+  }
+  .fa-heart,
+  .fa-heart-broken {
+    top: 75%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .result {
+    width: 90vw;
+    margin-left: 5%;
+    height: 180px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale =1.0">
+    <title>SPLENDID LOVE GAME</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <section class="welcome">
+      <h2 class="visibility">SPLENDID &nbsp; &nbsp; &nbsp; LOVE &nbsp; &nbsp; &nbsp; GAME</h2>
+      <button type="button" class="start-game-btn">START GAME</button>
+    </section>
+
+    <section class="love-calculator-section">
+      <h2>SPLENDID &nbsp; &nbsp; &nbsp; LOVE &nbsp; &nbsp; &nbsp; GAME</h2>
+      <div class="love-calculator visibility">
+        <i class="fa fa-arrow-left fa-2x"></i>
+        <button type="button" class="refresh-btn">REFRESH</button>
+        <div class="percent-display"></div>
+        <div class="input-container">
+          <input type="text" placeholder="Enter Your Name" id="playerName" class="input name"> <br>
+          <input type="text" placeholder="Enter Your Crush Name" id="crushName" class="input crush-name"> <br>
+        </div>
+        <button type="button" class="check-btn">CHECK</button> <br>
+        <i class="fa-solid fa-heart  fa-10x" id="wholeHeart"></i> <br>
+        <i class="fas fa-heart-broken fa-10x visibility" id="brokenHeart"></i>
+        <textarea name="result" id="result" class="result"></textarea>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
