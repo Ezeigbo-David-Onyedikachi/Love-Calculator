@@ -1,7 +1,6 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale =1.0">
     <title>SPLENDID LOVE GAME</title>
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -30,6 +29,65 @@
         <i class="fa-solid fa-heart  fa-10x" id="wholeHeart"></i> <br>
         <i class="fas fa-heart-broken fa-10x visibility" id="brokenHeart"></i>
         <textarea name="result" id="result" class="result"></textarea>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body> -->
+<!-- </html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPLENDID LOVE GAME</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  </head>
+  <body>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section" id="welcomeSection">
+      <h1 class="main-title">SPLENDID LOVE GAME</h1>
+      <div class="start-btn-container">
+        <button type="button" class="btn start-game-btn" id="startGameBtn">START GAME</button>
+      </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="love-calculator-section hidden" id="calculatorSection">
+      <h2 class="main-title">Love Calculator</h2>
+      <div class="love-calculator">
+        <!-- Top Bar -->
+        <div class="calc-header">
+          <i class="fa fa-arrow-left back-icon" id="backBtn"></i>
+          <button type="button" class="btn refresh-btn" id="refreshBtn">RESET</button>
+        </div>
+
+        <div class="calc-body">
+          <!-- Inputs Column -->
+          <div class="input-group">
+            <input type="text" placeholder="Enter Your Name" id="playerName" class="input-field" autocomplete="off">
+            <input type="text" placeholder="Enter Crush's Name" id="crushName" class="input-field" autocomplete="off">
+            <div class="error-msg" id="errorMsg"></div>
+            <button type="button" class="btn check-btn" id="checkBtn">CHECK LOVE</button>
+          </div>
+
+          <!-- Visuals Column -->
+          <div class="visual-group">
+            <div class="percent-display" id="percentDisplay">--%</div>
+            <div class="heart-container">
+              <i class="fa-solid fa-heart" id="wholeHeart"></i>
+              <i class="fas fa-heart-broken hidden" id="brokenHeart"></i>
+            </div>
+            <div class="result-area">
+              <textarea name="result" id="result" class="result-text" readonly placeholder="Results appear here..."></textarea>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
     <script src="script.js"></script>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Miss+Fajardose&family=Pacifico&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Miss+Fajardose&family=Pacifico&display=swap');
 :root {
   --primary-color: #be9292;
   --secondary-color: #fff1fb;
@@ -16,17 +16,17 @@ body {
 }
 
 /* Headings */
-h2 {
+/* h2 {
   font-family: 'Pacifico', cursive;
   font-weight: 400;
   font-style: normal;
   font-size: 4rem;
   color: var(--accent-color);
   text-align: center;
-}
+} */
 
 /* The First Section of the Love Calculator */
-.start-game-btn {
+/* .start-game-btn {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -37,10 +37,10 @@ h2 {
   height: 20%;
   box-shadow: 0 5px rgba(172, 136, 136, 0.2), 0 10px 15px rgba(0, 0, 0, 0.3);
   font-size: 1.5rem;
-}
+} */
 
 /* The Second Section of the Love Calculator */
-.love-calculator {
+/* .love-calculator {
   border: 3px solid var(--primary-color);
   border-radius: 14.8%;
   width: 65vw;
@@ -48,19 +48,19 @@ h2 {
   margin: 2.2% auto;
   background-color: var(--secondary-color);
   position: relative;
-}
+} */
 
 /*Arrow Icon*/
-.fa-arrow-left {
+/* .fa-arrow-left {
   position: absolute;
   top: 10%;
   left: 2%;
   color: var(--primary-color);
   cursor: pointer;
-}
+} */
 
 /*The Refresh Button, Percentage Display, Input Fields, and Check Button*/
-.refresh-btn {
+/* .refresh-btn {
   width: 10%;
   height: 5vh;
   background-color: var(--secondary-color);
@@ -113,19 +113,19 @@ h2 {
   border: 2px solid var(--primary-color);
   color: var(--primary-color);
   cursor: pointer;
-}
+} */
 
 /*Icons*/
-.fa-heart,
+/* .fa-heart,
 .fa-heart-broken {
   position: absolute;
   left: 84.5%;
   top: 30%;
   transform: translateX(-50%);
-}
+} */
 
 /*Result Textarea*/
-.result {
+/* .result {
   width: 63.5vw;
   height: 25vh;
   margin-left: 0.8%;
@@ -165,7 +165,7 @@ h2 {
   }
   100% {
     transform: translate(0, 0) rotate(0deg);
-  }
+  } */
 
   /* 0%   { transform: translateX(0); }
   25%  { transform: translateX(-4px); }
@@ -173,10 +173,10 @@ h2 {
   75%  { transform: translateX(-4px); }
   100% { transform: translateX(0); } */
 
-}
+/* } */
 
 /*Responsivenesss*/
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
   h2 {
     font-size: 2.5rem;
   }
@@ -216,4 +216,290 @@ h2 {
     height: 180px;
     font-size: 1rem;
   }
-}
+} */
+
+:root {
+        --primary-color: #be9292;
+        --secondary-color: #fff1fb;
+        --accent-color: #ff4081;
+        --error-color: #d32f2f;
+        --background-gradient: linear-gradient(135deg, #be9292 0%, #ffdde1 100%);
+        --shadow: 0 10px 20px rgba(0,0,0,0.15);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: var(--background-gradient);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+        overflow-x: hidden;
+      }
+
+      /* --- Animations --- */
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+      }
+
+      @keyframes shake {
+        0% { transform: translate(1px, 1px) rotate(0deg); }
+        10% { transform: translate(-1px, -2px) rotate(-1deg); }
+        20% { transform: translate(-3px, 0px) rotate(1deg); }
+        30% { transform: translate(3px, 2px) rotate(0deg); }
+        40% { transform: translate(1px, -1px) rotate(1deg); }
+        50% { transform: translate(-1px, 2px) rotate(-1deg); }
+        60% { transform: translate(-3px, 1px) rotate(0deg); }
+        70% { transform: translate(3px, 1px) rotate(-1deg); }
+        80% { transform: translate(-1px, -1px) rotate(1deg); }
+        90% { transform: translate(1px, 2px) rotate(0deg); }
+        100% { transform: translate(1px, -2px) rotate(-1deg); }
+      }
+
+      .shake {
+        animation: shake 0.5s;
+      }
+
+      /* --- Utilities --- */
+      .hidden {
+        display: none !important;
+      }
+      
+      .btn {
+        font-family: 'VT323', monospace;
+        font-size: 1.5rem;
+        padding: 0.5rem 1.5rem;
+        border: 2px solid var(--primary-color);
+        background: white;
+        color: var(--primary-color);
+        cursor: pointer;
+        transition: all 0.2s ease;
+        text-transform: uppercase;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      }
+
+      .btn:hover {
+        background: var(--primary-color);
+        color: white;
+        transform: translateY(-2px);
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      /* --- Welcome Section --- */
+      .welcome-section {
+        text-align: center;
+        width: 100%;
+        max-width: 600px;
+        animation: float 3s ease-in-out infinite;
+      }
+
+      .main-title {
+        font-family: 'Pacifico', cursive;
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        color: #fff;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        margin-bottom: 2rem;
+        line-height: 1.2;
+      }
+
+      .start-btn-container {
+        margin-top: 2rem;
+      }
+
+      .start-game-btn {
+        font-size: 2rem;
+        padding: 1rem 3rem;
+        background: white;
+        color: var(--accent-color);
+        border: none;
+        border-radius: 50px;
+      }
+
+      /* --- Calculator Section --- */
+      .love-calculator-section {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      h2.main-title {
+         font-size: 2.5rem; 
+         margin-bottom: 1rem;
+      }
+
+      /* The "Machine" Container */
+      .love-calculator {
+        background-color: var(--secondary-color);
+        border: 4px solid var(--primary-color);
+        border-radius: 20px;
+        width: 100%;
+        max-width: 800px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      /* Header Bar inside Calculator */
+      .calc-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px dashed var(--primary-color);
+        padding-bottom: 1rem;
+      }
+
+      .back-icon {
+        color: var(--primary-color);
+        cursor: pointer;
+        transition: transform 0.2s;
+        font-size: 1.5rem;
+      }
+
+      .back-icon:hover {
+        transform: scale(1.1);
+      }
+
+      .refresh-btn {
+        font-size: 1.2rem;
+        padding: 0.2rem 1rem;
+      }
+
+      /* Main Content Grid */
+      .calc-body {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      /* Desktop: Two columns */
+      @media (min-width: 768px) {
+        .calc-body {
+          grid-template-columns: 1fr 1fr;
+          align-items: start;
+        }
+      }
+
+      /* Left Side: Inputs */
+      .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .input-field {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1.2rem;
+        border: 2px solid #e0e0e0;
+        border-radius: 10px;
+        font-family: 'Poppins', sans-serif;
+        background: white;
+        outline: none;
+        transition: border-color 0.3s;
+      }
+
+      .input-field:focus {
+        border-color: var(--accent-color);
+      }
+
+      .check-btn {
+        width: 100%;
+        margin-top: 1rem;
+        background: var(--accent-color);
+        color: white;
+        border: none;
+      }
+
+      .check-btn:hover {
+        background: #e91e63;
+      }
+
+      .error-msg {
+        color: var(--error-color);
+        font-size: 0.9rem;
+        text-align: center;
+        min-height: 1.2em; /* Reserve space */
+        font-weight: 600;
+      }
+
+      /* Right Side: Visuals */
+      .visual-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: white;
+        border-radius: 15px;
+        padding: 1.5rem;
+        border: 2px solid #eee;
+      }
+
+      .percent-display {
+        font-family: 'VT323', monospace;
+        font-size: 5rem;
+        color: var(--accent-color);
+        line-height: 1;
+        min-height: 80px;
+      }
+
+      .heart-container {
+        position: relative;
+        height: 120px;
+        width: 120px;
+        margin: 1rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .fa-heart, .fa-heart-broken {
+        font-size: 6rem;
+        transition: all 0.3s ease;
+      }
+      
+      .fa-heart { color: #ccc; } /* Default gray */
+
+      /* Result Text */
+      .result-area {
+        width: 100%;
+      }
+
+      .result-text {
+        width: 100%;
+        height: 100px;
+        border: none;
+        resize: none;
+        background: rgba(255, 255, 255, 0.5);
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.1rem;
+        text-align: center;
+        color: #333;
+        padding: 0.5rem;
+      }
+      
+      .result-text:focus {
+        outline: none;
+      }
+
+      /* Specific colors for results */
+      .high-love { color: #ff4081; }
+      .mid-love { color: #ff9800; }
+      .low-love { color: #555; }
